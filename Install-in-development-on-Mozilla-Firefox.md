@@ -1,3 +1,6 @@
+# Alternative
+ * [Firefox's official documentation for development](https://developer.mozilla.org/en/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension#installing)
+
 # Requirements
 1. Mozilla Firefox
 
