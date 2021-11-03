@@ -15,7 +15,7 @@ git clone git@github.com:NiceOpenSource/posttolemmy.git
 ## Chrome
 2. Go to ``chrome://extensions`` page in Google Chrome
 3. Click ``Load unpacked`` in the top-left corner
-4. Find the repository on your filesystem and oselect it as the extension's root
+4. Find the repository on your filesystem and select it as the extension's root
 
 # Updating
 Just pull new changes from the repository and they will be applied automatically, Chrome may require you to press the ``reload`` button on the ``chrome://extensions`` page
