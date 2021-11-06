@@ -13,6 +13,7 @@ git clone git@github.com:NiceOpenSource/posttolemmy.git
 4. Find the repository on your filesystem and open the file ``manifest.json``
 
 ## Chrome
+2. At the root of the repo, rename ``manifest.json => manifest.firefox.json``  and ``manifest.chrome.json => manifest.json``
 2. Go to ``chrome://extensions`` page in Google Chrome
 3. Click ``Load unpacked`` in the top-left corner
 4. Find the repository on your filesystem and select it as the extension's root
