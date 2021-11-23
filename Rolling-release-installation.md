@@ -8,13 +8,14 @@ git clone git@github.com:NiceOpenSource/posttolemmy.git
 ```
 
 ## Firefox
-2. At the root of the repo, rename ``firefox.json => manifest.json``
-2. Go to ``about:debugging#/runtime/this-firefox`` page in firefox
-3. Click on ``Load Temporary Add-on``
-4. Find the repository on your filesystem and open the file ``manifest.json``
+2. At the root of the repo, rename ``manifest.firefox.json => manifest.json``
+3. Change the value of browser_specific_settings.gecko.id in the manifest.json
+4. Go to ``about:debugging#/runtime/this-firefox`` page in firefox
+5. Click on ``Load Temporary Add-on``
+6. Find the repository on your filesystem and open the file ``manifest.json``
 
 ## Chrome
-2. At the root of the repo, rename ``chrome.json => manifest.json``
+2. At the root of the repo, rename ``manifest.chrome.json => manifest.json``
 3. Go to ``chrome://extensions`` page in Google Chrome
 4. Click ``Load unpacked`` in the top-left corner
 5. Find the repository on your filesystem and select it as the extension's root
