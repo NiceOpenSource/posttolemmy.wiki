@@ -9,7 +9,7 @@ git clone git@github.com:NiceOpenSource/posttolemmy.git
 
 ## Firefox
 2. At the root of the repo, rename ``manifest.firefox.json => manifest.json``
-3. Change the value of ``browser_specific_settings.gecko.id`` in ``the manifest.json``
+3. Change the value of ``browser_specific_settings.gecko.id`` in the ``manifest.json``
 4. Go to ``about:debugging#/runtime/this-firefox`` page in firefox
 5. Click on ``Load Temporary Add-on``
 6. Find the repository on your filesystem and open the file ``manifest.json``
